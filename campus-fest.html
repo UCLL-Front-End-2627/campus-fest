@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Fest</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem 2.5rem;
+      min-height: 100vh;
+      box-sizing: border-box;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      color: #3b1f2b;
+      background: #fff4e0;
+      border-top: 14px solid #e4572e;
+    }
+    h1 { margin: 0 0 0.75rem; font-size: 3rem; color: #c2410c; }
+    h2 { margin: 1.5rem 0 0.5rem; font-size: 1.6rem; color: #7a1f4b; }
+    p { margin: 0.6rem 0; }
+    li { margin: 0.25rem 0; }
+    button {
+      font: inherit;
+      font-weight: 700;
+      padding: 0.5rem 1.4rem;
+      border: 2px solid #7a1f4b;
+      border-radius: 999px;
+      cursor: pointer;
+      background: #7a1f4b;
+      color: #fff;
+    }
+    button:disabled { background: #d9ccc0; border-color: #d9ccc0; color: #6b5f57; cursor: not-allowed; }
+    input { font: inherit; padding: 0.3rem 0.5rem; border-radius: 6px; border: 2px solid #c9a27e; background: #fff; color: inherit; }
+    label { margin-right: 0.5rem; }
+    .highlight { background: #ffd23f; font-weight: 700; }
+    body.party {
+      color: #fff;
+      background: linear-gradient(120deg, #7b2ff7, #f107a3, #ff7a18, #7b2ff7);
+      background-size: 300% 300%;
+      animation: lights 6s linear infinite;
+    }
+    body.party h1, body.party h2 { color: #fff; }
+    body.party .highlight, body.party input { color: #3b1f2b; }
+    @keyframes lights { to { background-position: 300% 0; } }
+    @media (prefers-reduced-motion: reduce) { body.party { animation: none; } }
+  </style>
+</head>
+<body>
+  <h1>Campus Fest</h1>
+  <p id="message">Doors open at 20:00.</p>
+  <p>
+    <label for="guest">Your name</label>
+    <input id="guest" type="text">
+  </p>
+  <button id="lights">Party lights</button>
+  <h2>Line-up</h2>
+  <ul id="lineup"></ul>
+</body>
+</html>
